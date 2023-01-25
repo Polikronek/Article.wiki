@@ -1,1 +1,1 @@
-Strona działa najlepij w rozdzielczośći 2560 na 1440![](https://raw.githubusercontent.com/Polikronek/Article/main/Article/Zrzut%20ekranu%202023-01-25%20211722.png) (coś nie działa responsywnoś tak jak powinna)
+Strona działa najlepiej w rozdzielczośći 2560 na 1440 (coś nie działa responsywnoś tak jak powinna)[](https://raw.githubusercontent.com/Polikronek/Article/main/Article/Zrzut%20ekranu%202023-01-25%20211722.png) 
